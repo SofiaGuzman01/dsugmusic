@@ -1,0 +1,90 @@
+/* Estilos generales */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fdf6f6;
+      color: #fff;
+    }
+
+    /* Encabezado */
+    header {
+     
+      background: linear-gradient(90deg, #b89d9b, #f58c7f);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8em;
+      font-weight: bold;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: rgb(233, 183, 183),79700;
+    }
+
+    /* Banner principal */
+    .banner {
+      height: 85vh;
+      background: url('https://images.unsplash.com/photo-1511379938547-c1f69419868d') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .banner h2 {
+      font-size: 3.2em;
+      background: rgba(255, 240, 240, 0.6);
+      padding: 20px 30px;
+      border-radius: 15px;
+    }
+
+    /* Secciones */
+    section {
+      padding: 50px 80px;
+      text-align: center;
+    }
+    section h3 {
+      font-size: 2em;
+      margin-bottom: 30px;
+      color: #1db954;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #000000;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(248, 248, 248, 0.6);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card p {
+      padding: 15px;
+      margin: 0;
+      font-weight: bold;
+    }
+
+    
+    

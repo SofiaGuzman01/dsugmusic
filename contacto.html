@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+    <header>
+         <!-- Encabezado -->
+    <h1>Music DS</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="Artistas.html">Artistas</a>
+      <a href="Nosotros.html">Nosotros</a>
+       <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+ <!-- Encabezado -->
+
+
+
+    <!-- contacto -->
+ 
+
+  <div class="container grid">
+    <!-- Formulario -->
+    <section class="card">
+      <form id="contactForm" novalidate>
+        <div class="row two">
+          <div>
+            <label for="nombre">Nombre *</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+          </div>
+          <div>
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" placeholder="tu@correo.com" required />
+          </div>
+        </div>
+
+        <div class="row two">
+          <div>
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" name="telefono" type="tel" placeholder="+57 300 000 0000" pattern="^[0-9+()\-.\s]{7,}$" />
+            <div class="help"> </div>
+          </div>
+          <div>
+            <label for="asunto">Asunto *</label>
+            <input id="asunto" name="asunto" type="text" placeholder="¿Cómo podemos ayudarte?" required />
+          </div>
+        </div>
+
+        <div>
+          <label for="motivo">Motivo</label>
+          <select id="motivo" name="motivo">
+            <option value="">Elige una opción</option>
+            <option value="soporte">Soporte</option>
+            <option value="ventas">Ayudas</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="mensaje">Mensaje *</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos más..." required></textarea>
+        </div>
+
+        <div>
+          <label class="muted" style="display:flex; gap:.6rem; align-items:center;">
+            <input type="checkbox" id="acepto" required />
+            Acepto la política de tratamiento de datos.
+          </label>
+          <div class="help">No compartimos tu información con terceros.</div>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn primary">Enviar mensaje</button>
+          <a class="btn" href="paginaprincipal.html">Volver al inicio</a>
+        </div>
+
+        <div id="msgOk" class="notice ok">¡Gracias! Tu mensaje fue enviado. Te contactaremos pronto.</div>
+        <div id="msgErr" class="notice err">Revisa los campos obligatorios o el formato del email.</div>
+      </form>
+    </section>
+
+    <!-- Datos de contacto -->
+    <aside class="card aside">
+      <h3>Información de contacto</h3>
+      <ul class="info-list">
+        <li>
+          <strong>Correo:</strong> <a class="link" href="mailto:hola@tuempresa.com">Music.Ds@gmail.com</a>
+          <div class="muted">Atención 24/7</div>
+        </li>
+        <li>
+          <strong>Teléfono/WhatsApp:</strong> <a class="link" href="tel:+573000000000">+57 300 000 0000</a>
+          <div class="muted">L–V 8:00–18:00</div>
+        </li>
+        
+          <span class="badge">Tiempo de respuesta: &lt; 24h</span>
+        </li>
+      </ul>
+
+      <p class="muted" style="margin-top:1rem;">También estamos en redes:
+        <a class="link" href="#">Instagram</a> · <a class="link" href="#">Facebook</a> 
+    </aside>
+  </div>
+
+  <footer>
+    © <span id="year"></span> Todos los derechos reservados.
+  </footer>
+
+  <script>
+    // Año dinámico
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Validación simple y mensaje de demo
+    const form = document.getElementById('contactForm');
+    const ok = document.getElementById('msgOk');
+    const err = document.getElementById('msgErr');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      err.style.display = 'none';
+      ok.style.display = 'none';
+
+      if (!form.checkValidity()) {
+        err.style.display = 'block';
+        return;
+      }
+      form.reset();
+      ok.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+</body>
+</html>
